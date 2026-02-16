@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026 马到成功 - 新年快乐</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <!-- 背景烟花画布 -->
+        <canvas id="fireworks"></canvas>
+
+        <!-- 主内容区 -->
+        <main class="content">
+            <div class="horse-container">
+                <!-- 抽象的奔马剪影/动画 -->
+                <div class="horse-svg">
+                    <svg viewBox="0 0 100 100" class="horse">
+                        <path d="M10,60 Q30,20 50,40 T90,30" fill="none" stroke="gold" stroke-width="2" class="path-animate"/>
+                        <circle cx="50" cy="40" r="2" fill="gold" />
+                    </svg>
+                </div>
+                <h1 class="title">马到成功</h1>
+            </div>
+
+            <div class="blessing-text">
+                <p class="year">2026 丙午马年</p>
+                <p class="message">万事如意 · 阖家欢乐 · 龙腾马跃</p>
+            </div>
+
+            <div class="interactive-area">
+                <button id="wishBtn" class="cool-btn">点亮祝福</button>
+            </div>
+        </main>
+
+        <!-- 装饰元素 -->
+        <div class="lantern left"></div>
+        <div class="lantern right"></div>
+    </div>
+
+    <!-- 弹窗祝福 -->
+    <div id="overlay" class="hidden">
+        <div class="modal">
+            <h2 id="modal-title">祝您：</h2>
+            <p id="modal-content"></p>
+            <button id="closeBtn">收下祝福</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
